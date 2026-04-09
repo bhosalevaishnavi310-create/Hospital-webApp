@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Appointment</title>
+</head>
+<body>
+    <h1>Book Appointment with Dr. <%= doctor.name %></h1>
+    <p>Specialization: <%= doctor.specialization %></p>
+
+    <hr>
+
+    <form action="/book/<%= doctor._id %>" method="POST">
+        <label for="date">Select Date:</label>
+        <input type="date" id="date" name="date" required>
+        
+        <br><br>
+        
+        <button type="submit">Confirm Appointment</button>
+    </form>
+
+    <br>
+    <a href="/doctors">Back to List</a>
+</body>
+</html>

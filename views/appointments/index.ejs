@@ -1,0 +1,14 @@
+<link rel="stylesheet" href="/css/style.css">
+
+<h2>My Appointments</h2>
+
+<% appointments.forEach(app => { %>
+  <div class="card">
+    <h4>Doctor:<%= app.doctor?.name || "Doctor Not assigned"%></h4>
+    <p>Date: <%= app.date %></p>
+
+    <form action="/appointments/<%= app._id %>?_method=DELETE" method="POST">
+      <button class="btn">Cancel</button>
+    </form>
+  </div>
+<% }) %>

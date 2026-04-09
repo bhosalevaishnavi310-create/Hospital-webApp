@@ -1,0 +1,39 @@
+<% layout('layouts/boilerplate') %>
+
+<div class="row">
+    <h1 class="text-center">Add New Doctor</h1>
+    <div class="col-6 offset-3">
+        <form action="/doctors" method="POST">
+            <div class="mb-3">
+                <label class="form-label" for="name">Name</label>
+                <input class="form-control" type="text" id="name" name="name" required>
+            </div>
+            <div class="mb-3">
+                <label class="form-label" for="specialization">Specialization</label>
+                <input class="form-control" type="text" id="specialization" name="specialization" required>
+            </div>
+            <div class="mb-3">
+                <label class="form-label" for="image">Image URL</label>
+                <input class="form-control" id="image" name="image">
+            </div>
+            <div class="mb-3">
+                <label class="form-label" for="fees">Fees</label>
+                <input class="form-control" type="Number" id="fees" name="fees">
+            </div>
+            <div class="mb-3">
+                <label class="form-label" for="location">Location</label>
+                <input class="form-control" type="text" id="location" name="location">
+            </div>
+            <div class="mb-3">
+                <label class="form-label" for="experience">Experience</label>
+                <input class="form-control" type="Number" id="experience" name="experience">
+            </div>
+            <div class="mb-3">
+                <label class="form-label" for="about">About</label>
+                <input class="form-control" type="text" id="about" name="about">
+            </div>
+            <button class="btn btn-success">Add Doctor</button>
+        </form>
+        <a href="/doctors" class="btn btn-secondary mt-3">Back to List</a>
+    </div>
+</div>
